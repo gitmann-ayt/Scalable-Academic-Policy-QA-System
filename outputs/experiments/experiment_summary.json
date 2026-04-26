@@ -1,0 +1,7 @@
+{
+  "num_chunks": 175,
+  "num_queries": 8,
+  "exp1_avg_tfidf_precision": 1.0,
+  "exp1_avg_minhash_precision": 0.1,
+  "exp1_avg_simhash_precision": 0.15000000000000002
+}
