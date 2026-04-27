@@ -86,7 +86,7 @@ From the Experiments tab, run all three required analyses:
 
 Output plots are saved in outputs/experiments.
 
-## Evaluation (Phase 10)
+## Evaluation
 
 - Use evaluation/evaluation.py to generate a 10-15 query manual scoring sheet.
 - Sheet path: outputs/evaluation/manual_evaluation_sheet.csv
