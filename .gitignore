@@ -1,0 +1,34 @@
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+.venv/
+ENV/
+env/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Local databases and caches
+.chroma_db/
+.pytest_cache/
+.mypy_cache/
+
+# Generated outputs and temporary artifacts
+outputs/
+!outputs/.gitkeep
+outputs/cache/
+
+# Local data files / large docs
+data/handbooks/
+Big_Data_Project_Roadmap.docx
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/
